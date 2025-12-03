@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Percy Jackson Fan Page</title>
+  <style>
+    body {
+      font-family: Georgia, serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f9;
+      color: #222;
+    }
+
+    header {
+      background: #1d3557;
+      color: #f1faee;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav a {
+      margin: 0 12px;
+      color: #f1faee;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+    }
+
+   
+    .images {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+
+    .images img {
+      width: 100%;
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+    }
+
+    .images img:hover {
+      transform: scale(1.05);
+    }
+
+   
+    .animated-text {
+      text-align: center;
+      font-size: 26px;
+      font-weight: bold;
+      margin: 20px 0;
+      animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+      from { color: #1d3557; text-shadow: none; }
+      to { color: #e63946; text-shadow: 0 0 10px #e63946; }
+    }
+
+   
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+    }
+
+    th, td {
+      border: 1px solid #ccc;
+      padding: 10px;
+      text-align: center;
+    }
+
+    th {
+      background: #1d3557;
+      color: #f1faee;
+    }
+
+   
+    @media (max-width: 600px) {
+      nav {
+        display: flex;
+        flex-direction: column;
+      }
+      nav a {
+        margin: 10px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>⚡ Percy Jackson & The Olympians ⚡</h1>
+    <nav>
+      <a href="https://rickriordan.com/" target="_blank">Rick Riordan</a>
+      <a href="https://en.wikipedia.org/wiki/Percy_Jackson" target="_blank">Wikipedia</a>
+      <a href="https://www.goodreads.com/series/40737-percy-jackson-and-the-olympians" target="_blank">Goodreads</a>
+      <a href="https://www.disneyplus.com/series/percy-jackson-and-the-olympians/4ZjrwYf3tOjB" target="_blank">Disney+</a>
+      <a href="https://riordan.fandom.com/wiki/Main_Page" target="_blank">Fandom Wiki</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h2>Welcome Demigods!</h2>
+    <p>This site celebrates Percy Jackson and the world of Camp Half-Blood. Explore the books, characters, and mythology!</p>
+
+    
+    <div class="animated-text">Camp Half-Blood Awaits You 🏛️</div>
+
+  
+    <div class="images">
+      <img src="book01.jpg" alt="Percy Jackson Book 1">
+      <img src="book02.jpg" alt="Percy Jackson Book 2">
+      <img src="book03.jpg" alt="Percy Jackson Book 3">
+      <img src="book004.jpg" alt="Percy Jackson Book 4">
+      <img src="book05.jpg" alt="Percy Jackson Book 5">
+
+
+    </div>
+
+    
+    <h3>Main Characters</h3>
+    <ul>
+      <li>Percy Jackson – Son of Poseidon</li>
+      <li>Annabeth Chase – Daughter of Athena</li>
+      <li>Grover Underwood – Satyr</li>
+      <li>Luke Castellan – Son of Hermes</li>
+      <li>Thalia Grace – Daughter of Zeus</li>
+    </ul>
+
+    
+    <h3>Percy Jackson & The Olympians Series</h3>
+    <table>
+      <tr>
+        <th>Book</th>
+        <th>Title</th>
+        <th>Release Year</th>
+      </tr>
+      <tr>
+        <td>1</td>
+        <td>The Lightning Thief</td>
+        <td>2005</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>The Sea of Monsters</td>
+        <td>2006</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>The Titan's Curse</td>
+        <td>2007</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>The Battle of the Labyrinth</td>
+        <td>2008</td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td>The Last Olympian</td>
+        <td>2009</td>
+      </tr>
+    </table>
+
+    
+    <h3>Click for a Random Percy Jackson Quote</h3>
+    <button onclick="showQuote()">Inspire Me ⚡</button>
+    <p id="quote"></p>
+  </div>
+
+  <script>
+    function showQuote() {
+      const quotes = [
+        "“If my life is going to mean anything, I have to live it myself.” – Percy",
+        "“Being a hero doesn’t mean you’re invincible. It just means you’re brave enough to stand up and do what’s needed.” – Percy",
+        "“The real world is where the monsters are.” – Percy",
+        "“You can’t give up on your family, no matter how tempting they make it.” – Annabeth",
+        "“Even strength must bow to wisdom sometimes.” – Annabeth"
+      ];
+      const randomQuote = quotes[Math.floor(Math.random() * quotes.length)];
+      document.getElementById("quote").innerText = randomQuote;
+    }
+  </script>
+</body>
+</html>
